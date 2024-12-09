@@ -8,14 +8,7 @@ Welcome to the **Nans Vortex Mod Downloader**! This tool automates the process o
 - [Features](#features)
 - [Requirements](#requirements)
 - [Installation](#installation)
-- [Setup Guide](#setup-guide)
-- [Usage](#usage)
-- [Customization](#customization)
 - [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
-- [License](#license)
-- [Acknowledgements](#acknowledgements)
-- [Contact](#contact)
 
 ---
 
